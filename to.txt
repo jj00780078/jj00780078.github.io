@@ -112,20 +112,6 @@
       "ext": ""
     },
 
-   {
-      "key": "Gz360",
-      "name": "🌻瓜子┃1080P",
-      "type": 3,
-      "api": "csp_Gz360",
-      "searchable": 1,
-      "quickSearch": 0,
-      "timeout": 12,
-      "ext": {
-        "danmu": true,
-        "danmu_api": "https://dm.211.li/nonay"
-      }
-    },
-
     {
       "key": "苹果",
       "name": "⛵️｜ 小苹果",
