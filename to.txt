@@ -50,12 +50,15 @@
       "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/TMDB多線影視.py"
     },
 
-        {
-            "key": "剧圈圈在线.py",
-            "name": "🗽｜剧圈圈在线",
-            "type": 3,
-            "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/剧圈圈在线.py"
-        },
+   {
+       "key": "剧圈圈在线.py",
+       "name": "🗽｜剧圈圈在线",
+       "type": 3,
+       "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/剧圈圈在线.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+     },
     {
       "key": "py_文才",
       "name": "🖍️┃文才┃影视",
