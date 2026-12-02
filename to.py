@@ -36,28 +36,7 @@
       "changeable": 1,
       "type": 3
     },
-  {
-   "key": "py_xlys",
-   "name": "🛫丨雪落影视[py]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/xlys.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": {
-    "host": "https://v.xl.in.ua",
-    "pageFmt": ""
-   }
-  },
-  {
-   "key": "py_pianku4k",
-   "name": "🛫丨片库[py]",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/pianku4k.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
+
   {
    "key": "py_huavod",
    "name": "🛫丨华视[py]",
