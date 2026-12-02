@@ -25,12 +25,24 @@
       "changeable": 1,
       "type": 3
     },
-    {
-      "key": "小蜜蜂影院.py",
-      "name": "📚｜小蜜蜂影院",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/小蜜蜂影院.py"
-    },
+  {
+   "key": "py_huavod",
+   "name": "🛫丨华视[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/huavod.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "py_Asyouwish",
+   "name": "🛫丨如意[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/ruyishipin.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
     {
       "key": "公众号【极客测评馆】猎手PY",
       "name": "⭐️丨猎手PY",
@@ -64,53 +76,34 @@
         "site": "https://www.hkybqufgh.com,https://www.sizhengxt.com,https://0996zp.com,https://9zhoukj.com/,https://www.sizhengxt.com,https://www.tjrongze.com,https://www.jiabaide.cn,https://cqzuoer.com"
       }
     },
-   {
-      "key": "Gz360",
-      "name": "🌻瓜子┃1080P",
-      "type": 3,
-      "api": "csp_Gz360",
-      "searchable": 1,
-      "quickSearch": 0,
-      "timeout": 12,
-      "ext": {
-        "danmu": true,
-        "danmu_api": "https://dm.211.li/nonay"
-      }
-    },
-
     {
-      "key": "4gtv_py",
-      "name": "📺┃4GTV直播",
-      "type": 3,
-      "api": "https://d.kstore.dev/download/14996/py/4GTV.py",
-      "searchable": 1,
+      "key": "drpyS_55影视",
+      "name": "🍯｜55影视(DS)",
+      "type": 4,
+      "api": "http://192.129.140.23:5757/api/55影视?pwd=dzyyds",
+      "searchable": 2,
+      "filterable": 0,
       "quickSearch": 1,
-      "filterable": 0
+      "title": "55影视",
+      "类型": "影视",
+      "lang": "ds",
+      "ext": ""
     },
     {
-      "key": "YouTube v2 源_py",
-      "name": "📺┃YouTube v2 源",
+      "key": "TMDB多線影視.py",
+      "name": "🗽｜TMDB多線影視",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/YouTube v2 源.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
+      "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/TMDB多線影視.py"
     },
     {
-      "key": "YouTube 👁️‍🗨️(火星兔)",
-      "name": "📺｜YT新聞直播",
+      "key": "UP影視.py",
+      "name": "🌐|UP影視",
       "type": 3,
-      "api": "csp_Ytdl",
       "searchable": 1,
       "quickSearch": 1,
-      "playerType": 2,
-      "timeout": 30,
       "filterable": 1,
-      "jar": "https://files.catbox.moe/hmml4f.txt",
-      "ext": {
-        "proxy": "",
-        "youtube_txt": "https://d.kstore.dev/download/14996/63vr18.txt"
-      }
+      "changeable": 1,
+      "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/UP影視.py"
     },
     {
       "key": "苹果",
