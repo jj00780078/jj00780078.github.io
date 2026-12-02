@@ -25,12 +25,7 @@
       "changeable": 1,
       "type": 3
     },
-    {
-      "key": "小蜜蜂影院.py",
-      "name": "📚｜小蜜蜂影院",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/小蜜蜂影院.py"
-    }, 
+
     {
       "key": "公众号【极客测评馆】猎手PY",
       "name": "⭐️丨猎手PY",
@@ -41,44 +36,46 @@
       "changeable": 1,
       "type": 3
     },
-		{
-			"key": "ikun",
-			"name": "🛫丨ikun",
-			"type": 1,
-			"api": "http://127.0.0.1:10079/p/0/proxy/https://ikunzyapi.com/api.php/provide/vod/?",
-			"playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=proxy&url=",
-			"playerType":1,
-			"searchable": 1,
-			"changeable": 1
-		},
-		{
-			"key": "暴風",
-			"name": "🛫丨暴風",
-			"type": 1,
-			"api": "http://127.0.0.1:10079/p/0/proxy/https://bfzyapi.com/api.php/provide/vod?",
-			"playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=proxy&url=",
-			"searchable": 1,
-			"changeable": 1
-		},
-		{
-			"key": "索尼",
-			"name": "🛫丨索尼 ",
-			"type": 1,
-			"api": "http://127.0.0.1:10079/p/0/proxy/https://suoniapi.com/api.php/provide/vod?",
-			"playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=proxy&url=",
-			"searchable": 1,
-			"changeable": 1
-		},
-		{
-			"key": "量子",
-			"name": "🛫丨量子",
-			"type": 1,
-			"api": "http://127.0.0.1:10079/p/0/proxy/http://cj.lziapi.com/api.php/provide/vod/?",
-			"playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=proxy&url=",
-			"playerType":1,
-			"searchable": 1,
-			"changeable": 1
-		},
+  {
+   "key": "py_xlys",
+   "name": "🛫丨雪落影视[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/xlys.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": {
+    "host": "https://v.xl.in.ua",
+    "pageFmt": ""
+   }
+  },
+  {
+   "key": "py_pianku4k",
+   "name": "🛫丨片库[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/pianku4k.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "py_huavod",
+   "name": "🛫丨华视[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/huavod.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "py_Asyouwish",
+   "name": "🛫丨如意[py]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/ruyishipin.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
        {
             "key": "独播影视",
             "name": "👖独播 • 影视",
