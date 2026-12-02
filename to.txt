@@ -49,33 +49,12 @@
       "type": 3,
       "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/TMDB多線影視.py"
     },
+
         {
-            "key": "半日99",
-            "name": "半日 | 免扫4K",
+            "key": "剧圈圈在线.py",
+            "name": "🗽｜剧圈圈在线",
             "type": 3,
-            "api": "csp_App99",
-            "ext": {
-                "host": "http://103.217.190.91:19987/app/bn",
-                "versionName": "3.5.8",
-                "name": "半日闲",
-                "package": "com.yf.lelian",
-                "buildNumber": "2001",
-                "buildSignature": "A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC"
-            }
-        },
-        {
-            "key": "剧圈99",
-            "name": "剧圈 | 免扫4K",
-            "type": 3,
-            "api": "csp_App99",
-            "ext": {
-                "host": "http://124.221.3.182:19987/app/bn",
-                "versionName": "1.2.0",
-                "name": "剧圈圈",
-                "package": "com.qingtangxiaozhuan.xyz",
-                "buildNumber": "2002",
-                "buildSignature": "054FA8DDA4319C6B6A9B954CA5777541C993F00B1B0BD4394F7EDE48184C4594"
-            }
+            "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/剧圈圈在线.py"
         },
     {
       "key": "py_文才",
