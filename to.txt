@@ -52,25 +52,17 @@
    {
       "key": "蛋蛋赞.py",
       "name": "💥蛋蛋赞💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/pytesx/蛋蛋赞.py",
+      "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/蛋蛋赞.py",
       "filterable": 1,
       "quickSearch": 1,
       "searchable": 1,
       "type": 3
     },  
-   {
-      "key": "欧乐影院.py",
-      "name": "💥欧乐影院💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/pytesx/欧乐影院.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3
-    },
+
    {
       "key": "乌云.py",
       "name": "💥Y乌云💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/pytesx/乌云.py",
+      "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/乌云.py",
       "filterable": 1,
       "quickSearch": 1,
       "searchable": 1,
@@ -79,21 +71,13 @@
    {
       "key": "枫叶影视4.py",
       "name": "💥枫叶影视9💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/pytesx/枫叶影视.py",
+      "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/枫叶影视.py",
       "filterable": 1,
       "quickSearch": 1,
       "searchable": 1,
       "type": 3
     },
-   {
-      "key": "片库5.py",
-      "name": "💥片库7💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/pytesx/片库.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3
-    },
+
    {
        "key": "剧圈圈在线.py",
        "name": "🗽｜剧圈圈在线",
