@@ -50,6 +50,15 @@
       "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/TMDB多線影視.py"
     },
    {
+      "key": "好片嚴選.py",
+      "name": "⛵️｜好片嚴選",
+      "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/好片嚴選.py",
+      "filterable": 1,
+      "quickSearch": 1,
+      "searchable": 1,
+      "type": 3
+    },  
+   {
       "key": "蛋蛋赞.py",
       "name": "💥蛋蛋赞💥",
       "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/蛋蛋赞.py",
@@ -58,7 +67,6 @@
       "searchable": 1,
       "type": 3
     },  
-
    {
       "key": "乌云.py",
       "name": "💥Y乌云💥",
