@@ -78,15 +78,7 @@
       "type": 3
     },
 
-   {
-       "key": "剧圈圈在线.py",
-       "name": "🗽｜剧圈圈在线",
-       "type": 3,
-       "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/剧圈圈在线.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-     },
+
     {
       "key": "py_文才",
       "name": "🖍️┃文才┃影视",
@@ -203,18 +195,7 @@
                 "sign": "ddtvf65f3a83d6d9ad6f"
             }
         },
-    {
-      "key":"csp_XBiu大米影視COM",
-      "name":"✈大米影視(XB)",
-      "type": 3,
-      "api":"csp_XBPQ",
-      "searchable":1,
-      "quickSearch":1,
-      "filterable":1,
-      "ext":{"线路数组": "","播放链接": "href=\"&&\"",
-      "分类url":"http://www.kmgmn.cn/s/{cateId}/by/time/page/{catePg}/year/{year}.html",
-      "分类": "電視劇$2#電影$1#動漫$4#綜藝$3"}
-    },
+
     {
       "key": "UP影視.py",
       "name": "🌐|UP影視",
@@ -224,16 +205,6 @@
       "filterable": 1,
       "changeable": 1,
       "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/UP影視.py"
-    },
-    {
-      "key": "py_aigua",
-      "name": "💖分享爱瓜",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/爱瓜(代理).py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1
     },
 
     {
