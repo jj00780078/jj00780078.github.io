@@ -135,16 +135,7 @@
    "quickSearch": 1,
    "filterable": 1
   },
-  {
-   "key": "cy_gulu",
-   "name": "⭐️┃咕噜4K",
-   "type": 3,
-   "api": "csp_Gulu",
-   "group": "4K",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
+
   {
    "key": "cy_hetun",
    "name": "⭐️┃河豚4K",
@@ -220,16 +211,7 @@
    "quickSearch": 1,
    "filterable": 1
   },
-  {
-   "key": "cy_moviehunter",
-   "name": "⭐️┃电影猎手",
-   "type": 3,
-   "api": "csp_MovieHunter",
-   "group": "影视",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
+
   {
    "key": "cy_dbku",
    "name": "⭐️┃独播库",
@@ -261,16 +243,7 @@
    "quickSearch": 1,
    "filterable": 1
   },
-  {
-   "key": "cy_huayi",
-   "name": "⭐️┃华谊影视",
-   "type": 3,
-   "api": "csp_HuaYi",
-   "group": "影视",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
+
   {
    "key": "cy_jianpian",
    "name": "⭐️┃荐片影视",
