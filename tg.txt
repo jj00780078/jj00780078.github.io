@@ -179,16 +179,6 @@
   },
 
   {
-   "key": "cy_jisuzhuiju",
-   "name": "⭐️┃极速追剧",
-   "type": 3,
-   "api": "csp_JiSuZhuiJu",
-   "group": "影视",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
    "key": "cy_hanjutv",
    "name": "⭐️┃韩剧TV",
    "type": 3,
@@ -214,26 +204,6 @@
    "name": "⭐️┃Y5影院",
    "type": 3,
    "api": "csp_Y5",
-   "group": "影视",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "cy_bubu",
-   "name": "⭐️┃布布",
-   "type": 3,
-   "api": "csp_BuBu",
-   "group": "影视",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "cy_dmxq",
-   "name": "⭐️┃大米星球",
-   "type": 3,
-   "api": "csp_Dmxq",
    "group": "影视",
    "searchable": 1,
    "quickSearch": 1,
@@ -412,16 +382,6 @@
    "filterable": 1
   },
 
-  {
-   "key": "cy_xiaoji",
-   "name": "⭐️┃小鸡看看",
-   "type": 3,
-   "api": "csp_Xiaoji",
-   "group": "影视",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
   {
    "key": "cy_xpg",
    "name": "⭐️┃小苹果",
