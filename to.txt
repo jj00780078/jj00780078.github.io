@@ -49,36 +49,7 @@
       "type": 3,
       "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/TMDB多線影視.py"
     },
-  {
-   "key": "cy_banyue4k",
-   "name": "🎉┃半月4K",
-   "type": 3,
-   "api": "csp_BanYue4K",
-   "group": "4K",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "cy_hellosht",
-   "name": "🎉┃K1影院",
-   "type": 3,
-   "api": "csp_Hellosht",
-   "group": "影视",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "cy_y5",
-   "name": "🎉┃Y5影院",
-   "type": 3,
-   "api": "csp_Y5",
-   "group": "影视",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
+
    {
       "key": "好片嚴選.py",
       "name": "⛵️｜好片嚴選",
