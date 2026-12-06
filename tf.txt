@@ -74,15 +74,6 @@
         },
 
    {
-      "key": "蛋蛋赞.py",
-      "name": "💥蛋蛋赞💥",
-      "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/蛋蛋赞.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3
-    },  
-   {
       "key": "乌云.py",
       "name": "💥Y乌云💥",
       "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/乌云.py",
@@ -138,31 +129,6 @@
       "lang": "hipy",
       "ext": ""
     },
-    {
-      "key": "catvod_荐片",
-      "name": "🍯｜荐片(cat)",
-      "type": 3,
-      "api": "http://192.129.140.23:5757/cat/荐片.js?pwd=dzyyds",
-      "searchable": 1,
-      "filterable": 1,
-      "quickSearch": 1,
-      "title": "荐片",
-      "lang": "cat",
-      "ext": ""
-    },
-    {
-      "key": "drpyS_55影视",
-      "name": "🍯｜55影视(DS)",
-      "type": 4,
-      "api": "http://192.129.140.23:5757/api/55影视?pwd=dzyyds",
-      "searchable": 2,
-      "filterable": 0,
-      "quickSearch": 1,
-      "title": "55影视",
-      "类型": "影视",
-      "lang": "ds",
-      "ext": ""
-    },
 
     {
       "key": "苹果",
@@ -185,39 +151,6 @@
       },
       "category": "综合"
     },
-       {
-            "key": "独播影视",
-            "name": "👖独播 • 影视",
-            "type": 3,
-            "api": "csp_Duboku",
-            "filterable": 1,
-            "quickSearch": 1,
-            "searchable": 1,
-            "changeable": 1
-        },
-        {
-            "key": "瓜子影视",
-            "name": "👖瓜子 • 影视",
-            "type": 3,
-            "api": "csp_Gz360"
-        },
-       {
-            "key": "布布",
-            "name": "👖布布 • APP",
-            "type": 3,
-            "api": "csp_YunDuo",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": {
-                "host": "https://323433ssdfd.top",
-                "finger": "WF-2c064bc5b3400788f31b848849bc3a60f835423ba2dfe69d7ea93974c216e4f2",
-                "aid": "com.web.player",
-                "sk": "WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1",
-                "client": "8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a",
-                "sign": "ddtvf65f3a83d6d9ad6f"
-            }
-        },
 
     {
       "key": "UP影視.py",
@@ -254,20 +187,7 @@
       },
       "changeable": 1
     }, 
-        {
-            "key": "mino",
-            "name": "📱MiNO┃影视",
-            "type": 3,
-            "api": "csp_MiNO",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 1,
-            "ext": {
-                "rotate_device": 1,
-                "auto_fallback": 1
-            }
-        },
-  
+
         {
             "key": "Mhdy",
             "name": "🎬猎手┃影视",
@@ -279,20 +199,17 @@
             "timeout": 20,
             "ext": ""
         },
-
-       {
-            "key": "红果·短剧",
-            "name": "🍒红果┃短剧",
+        {
+            "key": "AppV7_Fz",
+            "name": "🐷猪猪┃影视",
             "type": 3,
-            "api": "csp_HongGuo",
+            "api": "csp_AppV7",
             "searchable": 1,
-            "quickSearch": 0,
+            "quickSearch": 1,
             "filterable": 1,
-            "ext": {
-                "danmu": true,
-                "danmu_api": "https://dm.211.li/nonay"
-            }
+            "ext": "AppV7Fz"
         },
+
 
         {
             "key": "JpysWorld",
@@ -309,21 +226,6 @@
             }
         },
 
-        {
-            "key": "AppXY",
-            "name": "🌟星丫┃短剧",
-            "type": 3,
-            "api": "csp_AppXY",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "timeout": 12,
-            "genre": "shortdrama",
-            "ext": {
-                "danmu": true,
-                "danmu_api": "https://dm.211.li/nonay"
-            }
-        },
  
        {
             "key": "App99",
@@ -401,7 +303,19 @@
                 "danmu_api": "https://dm.211.li/nonay"
             }
         },
-
+       {
+            "key": "红果·短剧",
+            "name": "🍒红果┃短剧",
+            "type": 3,
+            "api": "csp_HongGuo",
+            "searchable": 1,
+            "quickSearch": 0,
+            "filterable": 1,
+            "ext": {
+                "danmu": true,
+                "danmu_api": "https://dm.211.li/nonay"
+            }
+        },
         {
             "key": "qishui",
             "name": "🥤汽水┃音乐",
