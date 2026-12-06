@@ -41,16 +41,7 @@
             "timeout": 15,
             "ext": {}
         },
-         {
-            "key": "AppV7_Fz",
-            "name": "🐷猪猪┃影视",
-            "type": 3,
-            "api": "csp_AppV7",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "AppV7Fz"
-        },
+
         {
             "key": "AppV7_Dsx",
             "name": "📦师兄┃影视",
