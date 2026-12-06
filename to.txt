@@ -127,19 +127,6 @@
       "lang": "cat",
       "ext": ""
     },
-    {
-      "key": "drpyS_55影视",
-      "name": "🍯｜55影视(DS)",
-      "type": 4,
-      "api": "http://192.129.140.23:5757/api/55影视?pwd=dzyyds",
-      "searchable": 2,
-      "filterable": 0,
-      "quickSearch": 1,
-      "title": "55影视",
-      "类型": "影视",
-      "lang": "ds",
-      "ext": ""
-    },
 
     {
       "key": "苹果",
