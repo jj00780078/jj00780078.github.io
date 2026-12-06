@@ -49,16 +49,50 @@
       "type": 3,
       "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/TMDB多線影視.py"
     },
-
-   {
-      "key": "好片嚴選.py",
-      "name": "⛵️｜好片嚴選",
-      "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/好片嚴選.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3
-    },  
+       {
+            "key": "KanJuMe",
+            "name": "🌍世界┃影视",
+            "type": 3,
+            "api": "csp_KanJuMe",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": {
+                "danmu": true,
+                "danmu_api": "https://dm.211.li/nonay"
+            }
+        },
+        {
+            "key": "ShanJu",
+            "name": "⚡闪剧┃影视",
+            "type": 3,
+            "api": "csp_ShanJu",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0,
+            "timeout": 15,
+            "ext": {}
+        },
+         {
+            "key": "AppV7_Fz",
+            "name": "🐷猪猪┃影视",
+            "type": 3,
+            "api": "csp_AppV7",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": "AppV7Fz"
+        },
+        {
+            "key": "AppV7_Dsx",
+            "name": "📦师兄┃影视",
+            "type": 3,
+            "api": "csp_DaShiXiong",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": ""
+        },
    {
       "key": "蛋蛋赞.py",
       "name": "💥蛋蛋赞💥",
