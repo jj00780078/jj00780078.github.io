@@ -97,6 +97,12 @@
       "searchable": 1,
       "type": 3
     },
+    {
+      "key": "咕嚕4K.py",
+      "name": "🗽｜咕嚕4K",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/咕嚕4K.py"
+    },
 
 
     {
