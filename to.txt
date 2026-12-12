@@ -19,7 +19,7 @@
     },
     {
       "key": "河豚[4K]-筛选版.py",
-      "name": "📚｜篩選用-河豚[4K]",
+      "name": "🐬｜篩選用-河豚[4K]",
       "group": "篩選用",
       "type": 3,
       "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/河豚[4K]-筛选版.py",
@@ -28,15 +28,11 @@
       "filterable": 1
     },  
     {
-      "key": "可可追剧.py",
-      "name": "📚｜篩選用-可可追剧",
-      "group": "篩選用",
+      "key": "小蜜蜂影院.py",
+      "name": "🦋｜篩選用-小蜜蜂影院",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/可可追剧.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },   
+      "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/小蜜蜂影院.py"
+    },
    {
       "key": "橘汁.PY",
       "name": "⭐️丨橘汁影視",
@@ -57,12 +53,7 @@
       "changeable": 1,
       "type": 3
     },
-    {
-      "key": "小蜜蜂影院.py",
-      "name": "🦋｜篩選用-小蜜蜂影院",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/小蜜蜂影院.py"
-    },
+
     {
       "key": "TMDB多線影視.py",
       "name": "🗽｜TMDB多線影視",
