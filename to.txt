@@ -292,6 +292,12 @@
       "logo": "https://epg.112114.xyz/logo/{name}.png",
       "url": "https://d.kstore.dev/download/14996/tvtv.txt"
     },
+    {
+      "name": "🎉華視界直播源（線上自動更新）",
+      "type": 0,
+      "ua": "okhttp,okhttp/3.8.1,Goiptv/8.8.8,okHttp/Mod-1.5.0.0",
+      "url": "http://raw.githubusercontent.com/jinzhe333/huashijie-share/main/huashijie.m3u"
+    },
 {
   "name": "💝油管直播[PY]",
   "type": 3,
