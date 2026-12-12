@@ -1,7 +1,7 @@
 {
   "spider": "https://raw.githubusercontent.com/cluntop/tvbox/refs/heads/main/jar/xs.jar",
   "logo": "https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1720314090387/ol.txt",
-  "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
+  "wallpaper": "http://tool.teyonds.com/api",
   "sites": [
 
     {
