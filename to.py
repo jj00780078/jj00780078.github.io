@@ -403,6 +403,12 @@
     }
   ],
   "lives": [
+      {
+      "name": "🎉華視界直播源（線上自動更新）",
+      "type": 0,
+      "ua": "okhttp,okhttp/3.8.1,Goiptv/8.8.8,okHttp/Mod-1.5.0.0",
+      "url": "http://raw.githubusercontent.com/jinzhe333/huashijie-share/main/huashijie.m3u"
+    },
     {
       "name": "💝 台灣新聞",
       "type": 0,
