@@ -88,7 +88,15 @@
       "quickSearch": 1,
       "searchable": 1
     },
-
+    {
+      "key": "悠看影视.py",
+      "name": "👙｜悠看影视",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/悠看影视.py",
+      "filterable": 1,
+      "quickSearch": 1,
+      "searchable": 1
+    },
 
     {
       "key": "py_文才",
