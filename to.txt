@@ -149,6 +149,7 @@
         {
             "key": "多多影视",
             "name": "⛵️ 多多| 免扫4K",
+           "spider": "https://s1.tuoguanyun.cn/autoupload/f/eix3x/20261214/exfc/0X0/easy12.14.png;md5;2b78425a78d597af81591e775b2a26a5",
             "type": 3,
             "api": "csp_YunDuo",
             "searchable": 1,
@@ -166,6 +167,7 @@
         {
             "key": "剧圈99",
             "name": "⛵️ 剧圈| 免扫4K",
+           "spider": "https://s1.tuoguanyun.cn/autoupload/f/eix3x/20261214/exfc/0X0/easy12.14.png;md5;2b78425a78d597af81591e775b2a26a5",
             "type": 3,
             "api": "csp_App99",
             "ext": {
@@ -180,6 +182,7 @@
         {
             "key": "半日99",
             "name": "⛵️ 半日暇| 免扫4K",
+           "spider": "https://s1.tuoguanyun.cn/autoupload/f/eix3x/20261214/exfc/0X0/easy12.14.png;md5;2b78425a78d597af81591e775b2a26a5",
             "type": 3,
             "api": "csp_App99",
             "ext": {
@@ -194,6 +197,7 @@
         {
             "key": "苹果",
             "name": "⛵️ 苹果| 免扫4K",
+           "spider": "https://s1.tuoguanyun.cn/autoupload/f/eix3x/20261214/exfc/0X0/easy12.14.png;md5;2b78425a78d597af81591e775b2a26a5",
             "type": 3,
             "api": "csp_AppDrama",
             "searchable": 1,
