@@ -306,6 +306,12 @@
       "ua": "okhttp,okhttp/3.8.1,Goiptv/8.8.8,okHttp/Mod-1.5.0.0",
       "url": "http://raw.githubusercontent.com/jinzhe333/huashijie-share/main/huashijie.m3u"
     },
+  {
+      "name": "💝HD直播",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/HD直播.py",
+      "ext": {}
+  }, 
 {
   "name": "💝油管直播[PY]",
   "type": 3,
