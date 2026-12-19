@@ -399,10 +399,10 @@
       "url": "http://wangziduoqing.com/yuan/zb.txt"
     },
     {
-      "name": "🎉123TV",
+      "name": "🎉夏天TG群",
       "type": 0,
       "ua": "okhttp,okhttp/3.8.1,Goiptv/8.8.8,okHttp/Mod-1.5.0.0",
-      "url": "http://tv123.vvvv.ee/tv.m3u"
+      "url": "https://iptv543.com/bbb.php"
     },
     {
       "name": "🎉TV123",
