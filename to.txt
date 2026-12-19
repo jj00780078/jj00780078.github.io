@@ -219,6 +219,7 @@
    {
       "key": "找剧4K",
       "name": "🎞找剧 • 4K🎞",
+      "jar": "https://gitee.com/xiaobainiubi666/vip/raw/main/666.jar;md5;77bccb7b09d724b3692f1109bbe724ae",
       "type": 3,
       "api": "csp_ZhaoJu",
       "searchable": 1,
@@ -229,6 +230,7 @@
     {
       "key": "爱美剧4K",
       "name": "🍿爱美剧 • 4K🍿",
+      "jar": "https://gitee.com/xiaobainiubi666/vip/raw/main/666.jar;md5;77bccb7b09d724b3692f1109bbe724ae",
       "type": 3,
       "api": "csp_Amj4K",
       "searchable": 1,
@@ -239,6 +241,7 @@
     {
       "key": "海外1080",
       "name": "🌏海外 • 1080🌏",
+      "jar": "https://gitee.com/xiaobainiubi666/vip/raw/main/666.jar;md5;77bccb7b09d724b3692f1109bbe724ae",
       "type": 3,
       "api": "csp_Jpys",
       "searchable": 1,
@@ -250,6 +253,7 @@
     {
       "key": "瓜子1080",
       "name": "🍈瓜子 • 1080🍈",
+      "jar": "https://gitee.com/xiaobainiubi666/vip/raw/main/666.jar;md5;77bccb7b09d724b3692f1109bbe724ae",
       "type": 3,
       "api": "csp_GuaziHz",
       "searchable": 1,
@@ -263,6 +267,7 @@
     {
       "key": "5551080",
       "name": "🎞️555 • 1080🎞️",
+      "jar": "https://gitee.com/xiaobainiubi666/vip/raw/main/666.jar;md5;77bccb7b09d724b3692f1109bbe724ae",
       "type": 3,
       "api": "csp_S555_1080",
       "searchable": 1,
@@ -273,6 +278,7 @@
     {
       "key": "Mt1080",
       "name": "🌾麦田 • 1080🌾",
+      "jar": "https://gitee.com/xiaobainiubi666/vip/raw/main/666.jar;md5;77bccb7b09d724b3692f1109bbe724ae",
       "type": 3,
       "api": "csp_Mt1080",
       "searchable": 1,
@@ -283,6 +289,7 @@
     {
       "key": "片帝4K",
       "name": "🎥片帝 • 4K🎥",
+      "jar": "https://gitee.com/xiaobainiubi666/vip/raw/main/666.jar;md5;77bccb7b09d724b3692f1109bbe724ae",
       "type": 3,
       "api": "csp_PianDi4K",
       "searchable": 1,
