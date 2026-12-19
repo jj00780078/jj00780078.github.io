@@ -216,7 +216,17 @@
                 "decrypt": "1"
             }
         },
-
+   {
+      "key": "找剧4K",
+      "name": "🎞找剧 • 4K🎞",
+      "jar": "https://gitee.com/xiaobainiubi666/vip/raw/main/666.jar;md5;77bccb7b09d724b3692f1109bbe724ae",
+      "type": 3,
+      "api": "csp_ZhaoJu",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "timeout": 60
+    },
     {
       "key": "爱美剧4K",
       "name": "🍿爱美剧 • 4K🍿",
