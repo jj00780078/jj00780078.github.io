@@ -216,7 +216,85 @@
                 "decrypt": "1"
             }
         },
-
+   {
+      "key": "找剧4K",
+      "name": "🎞找剧 • 4K🎞",
+      "type": 3,
+      "api": "csp_ZhaoJu",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "timeout": 60
+    },
+    {
+      "key": "爱美剧4K",
+      "name": "🍿爱美剧 • 4K🍿",
+      "type": 3,
+      "api": "csp_Amj4K",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "timeout": 60
+    }, 
+    {
+      "key": "海外1080",
+      "name": "🌏海外 • 1080🌏",
+      "type": 3,
+      "api": "csp_Jpys",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 60,
+      "ext": "https://yvyeigh.com"
+    },
+    {
+      "key": "瓜子1080",
+      "name": "🍈瓜子 • 1080🍈",
+      "type": 3,
+      "api": "csp_GuaziHz",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.433
+      }
+    },
+    {
+      "key": "5551080",
+      "name": "🎞️555 • 1080🎞️",
+      "type": 3,
+      "api": "csp_S555_1080",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "timeout": 60
+    },
+    {
+      "key": "Mt1080",
+      "name": "🌾麦田 • 1080🌾",
+      "type": 3,
+      "api": "csp_Mt1080",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "timeout": 60
+    },
+    {
+      "key": "片帝4K",
+      "name": "🎥片帝 • 4K🎥",
+      "type": 3,
+      "api": "csp_PianDi4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "site": [
+          "https://dongpian1.com"
+        ]
+      },
+      "timeout": 60
+    },
     {
       "key": "UP影視.py",
       "name": "🌐|UP影視",
