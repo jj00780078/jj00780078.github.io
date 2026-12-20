@@ -187,16 +187,16 @@
 "filterable":1
 },
     {
-      "key": "91成人短剧_1",
-      "name": "91成人短剧_1.py｜🔞",
+      "key": "51看片",
+      "name": "51看片.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/blob/main/py/91成人短剧_1.py"
+      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/blob/main/py/51看片.py"
     },
     {
-      "key": "91出品短剧",
-      "name": "91出品短剧.py｜🔞",
+      "key": "黄豆爽",
+      "name": "黄豆爽.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/blob/main/py/91出品短剧.py"
+      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/blob/main/py/黄豆爽.py"
     },
 
     {
@@ -212,16 +212,16 @@
       "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/blob/main/py/橙果短剧.py"
     },
     {
-      "key": "橙果短剧_2",
-      "name": "橙果短剧_2.py｜🔞",
+      "key": "苹果TV智能备",
+      "name": 苹果TV智能备.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/blob/main/py/橙果短剧_2.py"
+      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/blob/main/py/苹果TV智能备.py"
     },
     {
-      "key": "黄果漫剧",
-      "name": "黄果漫剧.py｜🔞",
+      "key": "涩里番",
+      "name": "涩里番.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/blob/main/py/黄果漫剧.py"
+      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/blob/main/py/涩里番.py"
     },
     {
       "key": "黄果短剧",
