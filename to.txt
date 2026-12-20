@@ -33,6 +33,36 @@
       "type": 3,
       "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/小蜜蜂影院.py"
     },
+  {
+    "key": "hd_live",
+    "name": "💝HD直播",
+    "type": 3,
+    "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/main/py/HD直播.py",
+    "searchable": 0,
+    "quickSearch": 0,
+    "changeable": 0,
+    "ext": ""
+  },
+  {
+    "key": "anbo_live",
+    "name": "💝安博直播-修复版",
+    "type": 3,
+    "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/main/py/安博直播-修复版.py",
+    "searchable": 0,
+    "quickSearch": 0,
+    "changeable": 0,
+    "ext": ""
+  },
+  {
+    "key": "gangtai_live",
+    "name": "💝港台电视直播-live",
+    "type": 3,
+    "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/main/py/港台电视直播-live.py",
+    "searchable": 0,
+    "quickSearch": 0,
+    "changeable": 0,
+    "ext": ""
+  },    
    {
       "key": "橘汁.PY",
       "name": "⭐️丨橘汁影視",
@@ -389,31 +419,7 @@
       "ua": "okhttp,okhttp/3.8.1,Goiptv/8.8.8,okHttp/Mod-1.5.0.0",
       "url": "http://raw.githubusercontent.com/jinzhe333/huashijie-share/main/huashijie.m3u"
     },
-{
-  "name": "💝HD直播",
-  "type": 3,
-  "playerType": 2,
-  "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/HD直播.py",
-  "ext": {
-    "ua": "Mozilla/5.0,okhttp,okhttp/3.8.1"
-  }
-},
-  {
-      "name": "💝安博直播-修复版",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/安博直播-修复版.py",
-  "ext": {
-    "ua": "Mozilla/5.0,okhttp,okhttp/3.8.1"
-  }
-  }, 
-  {
-      "name": "💝港台电视直播-live",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/港台电视直播-live.py",
-       "ext": {
-    "ua": "Mozilla/5.0,okhttp,okhttp/3.8.1"
-  }
-  },   
+
 {
   "name": "💝油管直播[PY]",
   "type": 3,
