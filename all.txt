@@ -1,275 +1,204 @@
 {
-  "sites": [
+  "urls": [
     {
-      "key": "饭太硬",
-      "name": "饭太硬",
-      "type": 0,
-      "api": "http://www.kkkkkbbbbb.com/api.php/provide/vod/at/xml/",
-      "playUrl": "http://www.饭太硬.com/tv",
-      "searchable": 0,
-      "changeable": 1,
-      "playerType": 2,
-      "categories": [
-        "国产剧",
-        "港台剧",
-        "日韩剧",
-        "欧美剧",
-        "泰剧",
-        "综艺"
-      ]
-    }
-  ],
-  "lives": [
-    {
-      "group": "台灣新聞",
-      "channels": [
-        {
-          "name": "台灣新聞",
-          "urls": [
-            "https://jj00780078.github.io/tt.txt"
-          ]
-        }
-      ]
-    }
-  ],
-  "parses": [
-    {
-      "name": "解析1",
-      "type": 0,
-      "url": "https://jj00780078.github.io/tt.txt"
-    }
-  ],
-  "flags": [
-    "youku",
-    "qq",
-    "iqiyi",
-    "qiyi",
-    "letv",
-    "sohu",
-    "tudou",
-    "pptv",
-    "mgtv",
-    "wasu"
-  ],
-  "ijk": [
-    {
-      "group": "软解码",
-      "options": [
-        {
-          "category": 4,
-          "name": "opensles",
-          "value": "0"
-        },
-        {
-          "category": 4,
-          "name": "overlay-format",
-          "value": "842225234"
-        },
-        {
-          "category": 4,
-          "name": "framedrop",
-          "value": "1"
-        },
-        {
-          "category": 4,
-          "name": "soundtouch",
-          "value": "1"
-        },
-        {
-          "category": 4,
-          "name": "start-on-prepared",
-          "value": "1"
-        },
-        {
-          "category": 1,
-          "name": "http-detect-range-support",
-          "value": "0"
-        },
-        {
-          "category": 1,
-          "name": "fflags",
-          "value": "fastseek"
-        },
-        {
-          "category": 2,
-          "name": "skip_loop_filter",
-          "value": "48"
-        },
-        {
-          "category": 4,
-          "name": "reconnect",
-          "value": "1"
-        },
-        {
-          "category": 4,
-          "name": "max-buffer-size",
-          "value": "5242880"
-        },
-        {
-          "category": 4,
-          "name": "enable-accurate-seek",
-          "value": "0"
-        },
-        {
-          "category": 4,
-          "name": "mediacodec",
-          "value": "0"
-        },
-        {
-          "category": 4,
-          "name": "mediacodec-auto-rotate",
-          "value": "0"
-        },
-        {
-          "category": 4,
-          "name": "mediacodec-handle-resolution-change",
-          "value": "0"
-        },
-        {
-          "category": 4,
-          "name": "mediacodec-hevc",
-          "value": "0"
-        }
-      ]
+      "name": "初忆gitlink",
+      "url": "https://www.gitlink.org.cn/attachments/entries/get_file?download_url=https://www.gitlink.org.cn/api/cykj/cy/raw/api.json?ref=master"
     },
     {
-      "group": "硬解码",
-      "options": [
-        {
-          "category": 4,
-          "name": "opensles",
-          "value": "0"
-        },
-        {
-          "category": 4,
-          "name": "overlay-format",
-          "value": "842225234"
-        },
-        {
-          "category": 4,
-          "name": "framedrop",
-          "value": "1"
-        },
-        {
-          "category": 4,
-          "name": "soundtouch",
-          "value": "1"
-        },
-        {
-          "category": 4,
-          "name": "start-on-prepared",
-          "value": "1"
-        },
-        {
-          "category": 1,
-          "name": "http-detect-range-support",
-          "value": "0"
-        },
-        {
-          "category": 1,
-          "name": "fflags",
-          "value": "fastseek"
-        },
-        {
-          "category": 2,
-          "name": "skip_loop_filter",
-          "value": "48"
-        },
-        {
-          "category": 4,
-          "name": "reconnect",
-          "value": "1"
-        },
-        {
-          "category": 4,
-          "name": "max-buffer-size",
-          "value": "5242880"
-        },
-        {
-          "category": 4,
-          "name": "enable-accurate-seek",
-          "value": "0"
-        },
-        {
-          "category": 4,
-          "name": "mediacodec",
-          "value": "1"
-        },
-        {
-          "category": 4,
-          "name": "mediacodec-auto-rotate",
-          "value": "1"
-        },
-        {
-          "category": 4,
-          "name": "mediacodec-handle-resolution-change",
-          "value": "1"
-        },
-        {
-          "category": 4,
-          "name": "mediacodec-hevc",
-          "value": "1"
-        }
-      ]
+      "name": "初忆接口",
+      "url": "https://glacat.com/cy-api"
+    },
+    {
+      "name": "初忆短链②",
+      "url": "https://toolspivot.com/zh/url-shortener/cy_api"
+    },
+    {
+      "name": "摸鱼",
+      "url": "http://www.y456y.com"
+    },
+    {
+      "name": "摸鱼备用",
+      "url": "http://fish.y456y.com"
+    },
+    {
+      "name": "牛二",
+      "url": "https://9280.kstore.vip/aiwex.json"
+    },
+    {
+      "name": "牛二备用",
+      "url": "https://9280.kstore.vip/newwex.json"
+    },
+    {
+      "name": "潇洒",
+      "url": "https://9877.kstore.space/sun.json"
+    },
+    {
+      "name": "潇洒综合",
+      "url": "https://qist.wyfc.qzz.io/xiaosa/api.json"
+    },
+    {
+      "name": "easy",
+      "url": "https://15318.kstore.space/easy.jpg"
+    },
+    {
+      "name": "林中小屋",
+      "url": "https://8815.kstore.vip/tvbox/wmz"
+    },
+    {
+      "name": "无意",
+      "url": "https://yc.wya6.cn/wykj.php"
+    },
+    {
+      "name": "嗷呜",
+      "url": "https://9763.kstore.vip/aowu.json"
+    },
+    {
+      "name": "嗷呜2",
+      "url": "https://0.wudaozhe.net/tvbox/嗷呜.json"
+    },
+    {
+      "name": "小盒子",
+      "url": "http://xhztv.top/xhz"
+    },
+    {
+      "name": "饭太硬",
+      "url": "http://www.饭太硬.cc/tv"
+    },
+    {
+      "name": "饭太硬备用",
+      "url": "https://0.wudaozhe.net/tvbox/饭太硬2线.json"
+    },
+    {
+      "name": "心魔",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json"
+    },
+    {
+      "name": "牛马线路",
+      "url": "https://nn.4688888.xyz/common.json"
+    },
+    {
+      "name": "天神",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/%E5%A4%A9%E7%A5%9EIY.json"
+    },
+    {
+      "name": "菜妮丝",
+      "url": "https://tv.菜妮丝.top"
+    },
+    {
+      "name": "肥猫",
+      "url": "https://0.wudaozhe.net/tvbox/肥猫.json"
+    },
+    {
+      "name": "龍哥接口",
+      "url": "http://lg.cmvip.cn/output/api.json"
+    },
+    {
+      "name": "老张",
+      "url": "https://zhangqun1818.serv00.net/zq/api.json"
+    },
+    {
+      "name": "健康家用",
+      "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json"
+    },
+    {
+      "name": "夏夏影视",
+      "url": "https://11405.kstore.space/xiaye/qk4k.json"
+    },
+    {
+      "name": "ok线路",
+      "url": "https://raw.liucn.cc/box/m.json"
+    },
+    {
+      "name": "唐三接口",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json"
+    },
+    {
+      "name": "主人的单仓",
+      "url": "http://movie.66608880.xyz/tvbox/config.json"
+    },
+    {
+      "name": "哈蜜瓜动漫线",
+      "url": "https://py.fcapp.indevs.in/up/py-config-20261127-235856.json"
+    },
+    {
+      "name": "小马",
+      "url": "https://szyyds.cn/tv/x.json"
+    },
+    {
+      "name": "xiaobaivip4k",
+      "url": "https://cnb.cool/xbvip666/vip/-/git/raw/main/xiaobaivip4k.json"
+    },
+    {
+      "name": "盒子迷",
+      "url": "https://盒子迷.top/禁止贩卖"
+    },
+    {
+      "name": "香雅情",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json"
+    },
+    {
+      "name": "南风",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json"
+    },
+    {
+      "name": "gh-proxy-韩老魔",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json"
+    },
+    {
+      "name": "青柠街口",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/cluntop/tvbox/main/aa.json"
+    },
+    {
+      "name": "玄骨cnb备份",
+      "url": "https://cnb.cool/ayrjk/tvbox/-/git/raw/main/api.json"
+    },
+    {
+      "name": "wenge",
+      "url": "http://wenge168.cn/tvbox.php"
+    },
+    {
+      "name": "韩剧TV线",
+      "url": "https://py.fcapp.indevs.in/up/py-config-20261128-061141.json"
+    },
+    {
+      "name": "枝枝影视线路",
+      "url": "https://py.fcapp.indevs.in/up/py-config-20261127-173204.json"
+    },
+    {
+      "name": "easytv",
+      "url": "https://15318.kstore.space/easytv.jpg"
+    },
+    {
+      "name": "初忆猫源",
+      "url": "https://cy-cat.pages.dev/index.js.md5"
+    },
+    {
+      "name": "牛二猫源",
+      "url": "https://9280.kstore.vip/cat/index.js.md5"
+    },
+    {
+      "name": "潇洒猫源",
+      "url": "https://xiaosage.361123.xyz/index.js.md5"
+    },
+    {
+      "name": "Y佬猫源",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Yswag/xptv-extensions/refs/heads/jstv/index.js.md5"
+    },
+    {
+      "name": "L佬猫源",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/lmentor/index.js.md5"
+    },
+    {
+      "name": "牛马猫源",
+      "url": "https://raw.giteeusercontent.com/iwueiqwuei/dsvfbgnh/raw/master/cat/index.js.md5"
+    },
+    {
+      "name": "沐猫源",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/aaaaa2780009/cat-bundle/main/cat/index.js.md5"
+    },
+    {
+      "name": "豆儿猫源",
+      "url": "https://woleigedouer:woleigedouer@catpaw.douer.me/index.js.md5"
     }
-  ],
-  "ads": [
-    "mimg.0c1q0l.cn",
-    "www.googletagmanager.com",
-    "www.google-analytics.com",
-    "mc.usihnbcq.cn",
-    "mg.g1mm3d.cn",
-    "mscs.svaeuzh.cn",
-    "cnzz.hhttm.top",
-    "tp.vinuxhome.com",
-    "cnzz.mmstat.com",
-    "www.baihuillq.com",
-    "s23.cnzz.com",
-    "z3.cnzz.com",
-    "c.cnzz.com",
-    "stj.v1vo.top",
-    "z12.cnzz.com",
-    "img.mosflower.cn",
-    "tips.gamevvip.com",
-    "ehwe.yhdtns.com",
-    "xdn.cqqc3.com",
-    "www.jixunkyy.cn",
-    "sp.chemacid.cn",
-    "hm.baidu.com",
-    "s9.cnzz.com",
-    "z6.cnzz.com",
-    "um.cavuc.com",
-    "mav.mavuz.com",
-    "wofwk.aoidf3.com",
-    "z5.cnzz.com",
-    "xc.hubeijieshikj.cn",
-    "tj.tianwenhu.com",
-    "xg.gars57.cn",
-    "k.jinxiuzhilv.com",
-    "cdn.bootcss.com",
-    "ppl.xunzhuo123.com",
-    "xomk.jiangjunmh.top",
-    "img.xunzhuo123.com",
-    "z1.cnzz.com",
-    "s13.cnzz.com",
-    "xg.huataisangao.cn",
-    "z7.cnzz.com",
-    "xg.huataisangao.cn",
-    "z2.cnzz.com",
-    "s96.cnzz.com",
-    "q11.cnzz.com",
-    "thy.dacedsfa.cn",
-    "xg.whsbpw.cn",
-    "s19.cnzz.com",
-    "z8.cnzz.com",
-    "s4.cnzz.com",
-    "f5w.as12df.top",
-    "ae01.alicdn.com",
-    "www.92424.cn",
-    "k.wudejia.com",
-    "vivovip.mmszxc.top",
-    "qiu.xixiqiu.com",
-    "cdnjs.hnfenxun.com",
-    "cms.qdwght.com"
   ]
 }
