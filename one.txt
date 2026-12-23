@@ -4,7 +4,34 @@
       "url": "https://jj00780078.github.io/tb.txt",
       "name": "👲自用tb"
     },
-
+        {
+            "name": "Easy（主力）",
+            "url": "https://15318.kstore.space/easytv.jpg"
+        },
+        {
+            "name": "Easy（备用）",
+            "url": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/easytv.jpg"
+        },
+        {
+            "name": "防失联公众号：熵侦（shāng zhēn），此处无接口，2026-12-01更新",
+            "url": ""
+        },
+        {
+            "name": "饭太硬",
+            "url": "http://www.饭太硬.cc/tv"
+        },
+        {
+            "name": "摸鱼儿",
+            "url": "http://www.y456y.com"
+        },
+        {
+            "name": "嗷呜",
+            "url": "http://www.嗷呜.cc/tv"
+        },
+        {
+            "name": "哈基米",
+            "url": "https://17264.kstore.space/哈基米.png"
+        },
     {
       "name": "初忆gitlink",
       "url": "https://www.gitlink.org.cn/attachments/entries/get_file?download_url=https://www.gitlink.org.cn/api/cykj/cy/raw/api.json?ref=master"
