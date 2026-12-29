@@ -1,7 +1,7 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/jar/custom_spider.jar",
-  "logo": "https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1720314090387/ol.txt",
-  "wallpaper": "http://tool.teyonds.com/api",
+  "spider": "https://qiniu.gongxueyun.com/upload/8589433/2026-10-22/noknow/740826520_1_1792704181267.jar;md5;a63ac4211fd6d23432634a2a7c8240b9",
+  "logo": "https://modelscope-resouces.oss-cn-zhangjiakou.aliyuncs.com/avatar%2Ff5309172-1af6-4c4f-a1c5-a4773a1cc718.gif",
+"wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "sites": [
 
     {
