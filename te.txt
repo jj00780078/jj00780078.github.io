@@ -1,7 +1,8 @@
 {
-  "spider": "https://qiniu.gongxueyun.com/upload/8589433/2026-10-22/noknow/740826520_1_1792704181267.jar;md5;a63ac4211fd6d23432634a2a7c8240b9",
-  "logo": "https://modelscope-resouces.oss-cn-zhangjiakou.aliyuncs.com/avatar%2Ff5309172-1af6-4c4f-a1c5-a4773a1cc718.gif",
-"wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
+  "spider": "https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261228/Sc8t/0X0/easy12.28.png;md5;590b2444b4054d9341847dcc5647b8fd",
+    "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
+    "logo": "https://pic2.ziyuan.wang/user/Easy/2026/12/easy-logo-loop_a38b8491c1767.gif",
+    "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
   "sites": [
 
     {
