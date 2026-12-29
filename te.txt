@@ -1,10 +1,39 @@
 {
-"spider":"https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1733932725378/fan.txt;md5;f98827d83bb8ca104b0b1ead61a98c5b",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/jar/custom_spider.jar",
+
 "wallpaper":"http://tool.teyonds.com/api",
 
 "sites":[
 
-
+    {
+      "key": "大米",
+      "name": "📚｜篩選用-大米影視",
+      "group": "篩選用",
+      "type": 3,
+      "playerType": "2",
+      "api": "csp_AppDaMi",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://d.kstore.dev/download/14996/jar/ttkx1.jar",
+      "ext": "https://app-v1.ecoliving168.com/"
+    },
+    {
+      "key": "河豚[4K]-筛选版.py",
+      "name": "🐬｜篩選用-河豚[4K]",
+      "group": "篩選用",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/河豚[4K]-筛选版.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },  
+    {
+      "key": "小蜜蜂影院.py",
+      "name": "🦋｜篩選用-小蜜蜂影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/jj00780078/jj00780078.github.io/refs/heads/main/py/小蜜蜂影院.py"
+    },
           {
             "key": "Wexduboku",
             "name": "🎦｜獨播庫｜",
