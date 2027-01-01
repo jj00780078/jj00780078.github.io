@@ -1,5 +1,5 @@
 {
- "spider": "https://www.gitlink.org.cn/attachments/entries/get_file?download_url=https://www.gitlink.org.cn/api/cykj/cy/raw/spider.jar?ref=master;md5;558f10de4d206d1b5a15a4db6fad874c",
+  "spider": "https://raw.githubusercontent.com/cluntop/tvbox/refs/heads/main/jar/xs.jar",
  "logo": "https://q1.qlogo.cn/g?b=qq&nk=1838555724&s=640",
  "sites": [
     {
