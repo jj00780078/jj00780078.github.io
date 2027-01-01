@@ -1,5 +1,5 @@
 {
-  "spider": "./spider.jar;md5;9567b2b794a36cb28f2a8089a521a069",
+  "spider": "https://raw.githubusercontent.com/qist/tvbox/906bf8cf4ab881dbafe552138da2ac515d073035/xiaosa/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "logo": "https://pic7.fukit.cn/autoupload/gE6Y0Af2tjXBCNig6CtNDI12_FRYNb81z6UPhMWD8iI/20251224/dJkT/1080X1080/logo.jpg/webp",
   "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
