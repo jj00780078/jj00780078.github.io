@@ -10,6 +10,34 @@
       "api": "csp_Douban",
       "searchable": 0
     },        
+{
+            "key": "索尼",
+            "name": "🌍VIP专享2K",
+            "type": 1,
+            "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
+            "playUrl": "",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "categories": ["韩剧","日韩综艺",
+            "国产剧",
+            "欧美剧",
+            "台剧",
+            "日剧",
+            
+            
+	     "泰剧",
+	     "记录片",
+            "海外剧",
+            "大陆综艺",
+	    
+	    "港台综艺",
+	    "欧美综艺",
+	     "港剧",
+	    "影视解说",
+            "国产动漫"
+          ]
+        },
 
    {
       "key": "咕噜1080p.py",
@@ -35,27 +63,7 @@
       "type": 3,
       "api": "http://150.158.52.248/tgyglib/初见影视.py"
     },
-    {
-      "key": "指南",
-      "name": "指南｜免扫JX",
-      "type": 3,
-      "api": "csp_Zhinan4K",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "jar": "https://yp.wya6.cn/tz/wyby.php;md5;a108d5e5b4588a469116d1fa5b9cdeca",
-      "timeout": 90,
-      "ext": {
-        "site": [
-          "https://4kzn.cc"
-        ],
-        "drives": [
-          "夸克",
-          "UC",
-          "百度"
-        ]
-      }
-    },
+
     {
       "key": "雪狐",
       "name": "雪狐影视",
@@ -90,13 +98,7 @@
         "搜索url": "/search/index?keyword={wd}&page={pg}"
       }
     },
-    {
-      "key": "4k-av",
-      "name": "💓‍4k-av",
-      "type": 3,
-      "api": "http://150.158.52.248/tgyglib/21da377c5e328d67e943a2acc1947ff3.py",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/09/11/21bf5077bc286e074ee40ba1d527e814.jpg;md5;bd387114ab7a7078f8ae8f120c733907"
-    },
+
     {
       "key": "globaltrack",
       "name": "Ⓜ️全球丨影视榜单",
@@ -105,32 +107,7 @@
       "indexs": 1,
       "searchable": 0
     },
-    {
-      "key": "配置中心",
-      "name": "配置 • 中心",
-      "type": 3,
-      "api": "csp_Config",
-      "searchable": 0,
-      "changeable": 0,
-      "indexs": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
-      }
-    },
-    {
-      "key": "本地",
-      "name": "本地 • 视频",
-      "type": 3,
-      "api": "csp_LocalFile"
-    },
-    {
-      "key": "预告",
-      "name": "新片 • 预告",
-      "type": 3,
-      "api": "csp_YGP",
-      "searchable": 0
-    },
+
     {
       "key": "热播影视",
       "name": "热播 • APP",
@@ -405,44 +382,6 @@
 
 
 
-{
-            "key": "索尼",
-            "name": "🌍VIP专享2K",
-            "type": 1,
-            "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
-            "playUrl": "",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "categories": ["韩剧","日韩综艺",
-            "国产剧",
-            "欧美剧",
-            "台剧",
-            "日剧",
-            
-            
-	     "泰剧",
-	     "记录片",
-            "海外剧",
-            "大陆综艺",
-	    
-	    "港台综艺",
-	    "欧美综艺",
-	     "港剧",
-	    "影视解说",
-            "国产动漫"
-          ]
-        },
-
-          {
-            "key": "Wexduboku",
-            "name": "🥇｜獨播庫｜",
-            "type": 3,
-            "api": "csp_WexdubokuGuard",
-            "jar": "https://raw.githubusercontent.com/fastbuild7099/fastbuild7099/refs/heads/main/jar1/wex.jar",
-            "searchable": 1,
-            "changeable": 1
-          },            
 
  {
       "key": "csp_Jpys",
@@ -451,8 +390,7 @@
       "api": "csp_Jpys"
     }
   ],
-  "doh":[{"name":"Google","url":"https://dns.google/dns-query","ips":["8.8.4.4","8.8.8.8"]},{"name":"Cloudflare","url":"https://cloudflare-dns.com/dns-query","ips":["1.1.1.1","1.0.0.1","2606:4700:4700::1111","2606:4700:4700::1001"]},{"name":"AdGuard","url":"https://dns.adguard.com/dns-query","ips":["94.140.14.140","94.140.14.141"]},{"name":"DNSWatch","url":"https://resolver2.dns.watch/dns-query","ips":["84.200.69.80","84.200.70.40"]},{"name":"Quad9","url":"https://dns.quad9.net/dns-quer","ips":["9.9.9.9","149.112.112.112"]}],
-  "ads":["mozai.4gtv.tv"],
+
   "lives": [
    {
       "name": "💝 台灣新聞",
