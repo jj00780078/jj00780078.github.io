@@ -1,5 +1,5 @@
 {
-  "spider": "http://150.158.52.248/tgyg/spider.jar",
+  "spider": "https://raw.githubusercontent.com/cluntop/tvbox/refs/heads/main/jar/xs.jar",
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "logo": "http://xhztv.top/xhz/logo.png",
   "sites": [
